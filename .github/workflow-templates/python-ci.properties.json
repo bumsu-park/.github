@@ -1,0 +1,6 @@
+{
+  "name": "Python CI + Autofix",
+  "description": "Org-standard Python CI pipeline with lint, test, deploy, review, and Claude autofix",
+  "iconName": "python",
+  "categories": ["Python", "CI"]
+}

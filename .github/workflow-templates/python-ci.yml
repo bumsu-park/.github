@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+
+jobs:
+  ci:
+    uses: bumsu-park/.github/.github/workflows/python-ci.yml@main
+    secrets: inherit
+    with:
+      python-version: "3.11"
+      lint-paths: "src/ tests/"
+      # deploy: true
+      # docker-image: "youruser/yourapp:tag"
+
+  autofix:
+    uses: bumsu-park/.github/.github/workflows/autofix.yml@main
+    secrets: inherit
