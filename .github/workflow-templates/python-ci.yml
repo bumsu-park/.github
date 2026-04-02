@@ -7,7 +7,7 @@ on:
 
 jobs:
   ci:
-    uses: bumsu-park/.github/.github/workflows/python-ci.yml@main
+    uses: bumsu-park/ci/.github/workflows/python-ci.yml@main
     secrets: inherit
     with:
       python-version: "3.11"
@@ -16,5 +16,5 @@ jobs:
       # docker-image: "youruser/yourapp:tag"
 
   autofix:
-    uses: bumsu-park/.github/.github/workflows/autofix.yml@main
+    uses: bumsu-park/ci/.github/workflows/autofix.yml@main
     secrets: inherit
